@@ -7,7 +7,7 @@
 
     <parameter name="browser" value="chrome"/> 
 
-    <parameter name="gridUrl" value="http://10.71.75.133:4444"/> 
+    <parameter name="gridUrl" value="http://localhost:4444"/> 
 
     <classes> 
 
@@ -23,7 +23,7 @@
 
     <parameter name="browser" value="firefox"/> 
 
-    <parameter name="gridUrl" value="http://10.71.75.133:4444"/> 
+    <parameter name="gridUrl" value="http://localhost:4444"/> 
 
     <classes> 
 
